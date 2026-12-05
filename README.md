@@ -12,6 +12,8 @@ Data Scientist @ ABEJA
 
 ### 2026
 
+- 2026-12-02: [GRPO における複数タスク・複数報酬での アドバンテージの計算方法の影響](https://tech-blog.abeja.asia/entry/llm-grpo-202612)
+  - 英語版: [The Impact of Advantage Computation in Multi-Task, Multi-Reward Reinforcement Learning for LLMs](https://codas-ai.org/blog/blog-008-en)
 - 2026-09-30: [NVIDIA Nemotron 3 Nano 30B A3B Base に対する汎用・金融特化SFT](https://tech-blog.abeja.asia/entry/llm-dev-nemotron-nano-sft-202609)
 - 2026-06-04: [新卒でデータサイエンティストとして入社して2年が経ちました｜テクプレたちの日常 by ABEJA](https://note.com/abeja/n/n700b2de7c560)
 - 2026-03-05: [GENIAC3期のLLM開発で使用したロングコンテキスト評価のベンチマーク公開](https://tech-blog.abeja.asia/entry/geniac3-longcontext-benchmark-pr-202603)
